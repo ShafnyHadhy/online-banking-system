@@ -1,0 +1,131 @@
+@charset "UTF-8";
+:root {
+    --midnight-green: #104F55;
+    --myrtle-blue: #32746D;
+    --cambridge-blue: #9EC5AB;
+    --dark-green: #01200F;
+    --night-green: #011502;
+}
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #32746D;
+    margin: 0;
+    background-image: linear-gradient(122deg, #32746e 10%, #01200F 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Decorative background shapes */
+body::before,
+body::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+body::before {
+    clip-path: circle(30% at left 20%);
+    opacity: 0.4;
+    background-image: linear-gradient(135deg, var(--midnight-green) 10%, var(--myrtle-blue) 100%);
+}
+body::after {
+    opacity: 0.4;
+    clip-path: circle(25% at right 80%);
+    background-image: linear-gradient(135deg, var(--midnight-green) 10%, var(--myrtle-blue) 100%);
+}
+
+::selection {
+    color: var(--myrtle-blue);
+    background: var(--midnight-green);
+}
+
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+form {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(26, 58, 111, 0.2);
+    width: 100%;
+    max-width: 500px;
+    flex:1;
+}
+
+h2 {
+    text-align: center;
+    color: var(--midnight-green);
+    margin-bottom: 30px;
+}
+
+.form-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.form-column {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-row {
+    margin-top: 20px;
+}
+
+.form-row label,
+.form-row input {
+    width: 100%;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background: linear-gradient(135deg, var(--dark-green), var(--myrtle-blue));
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: background 0.4s ease;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(-135deg, var(--dark-green), var(--myrtle-blue));
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+br {
+    display: none;
+}

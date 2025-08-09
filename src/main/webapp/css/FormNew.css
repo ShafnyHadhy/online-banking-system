@@ -1,0 +1,133 @@
+/* Import Font Awesome for icons */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+/* Import Poppins font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+body {
+    min-height: 100vh;	
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(122deg, #32746e 10%, #01200F 100%);
+    position: relative;
+    overflow: auto;
+    font-family: 'Poppins', sans-serif;
+}
+
+body::before,
+body::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+body::before {
+    clip-path: circle(30% at left 20%);
+    opacity: 0.4;
+    background-image: linear-gradient(135deg, #104F55 10%, #32746e 100%);
+}
+
+body::after {
+    opacity: 0.4;
+    clip-path: circle(25% at right 80%);
+    background-image: linear-gradient(135deg, #104F55 10%, #32746e 100%);
+}
+
+::selection {
+    color: #32746e;
+    background: #104F55;
+}
+
+/* Form styling */
+form {
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 400px;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 40px auto;
+}
+
+h2 {
+    text-align: center;
+    color: #01200F;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Input container with icon */
+.input-container {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-container i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #104F55;
+    font-size: 16px;
+}
+
+.input-container input {
+    width: 100%;
+    padding: 12px 15px 12px 40px;
+    border: 1px solid rgba(16, 79, 85, 0.3);
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    -webkit-appearance: none;
+}
+
+.input-container input:focus {
+    outline: none;
+    border-color: #32746D;
+    box-shadow: 0 0 0 2px rgba(50, 116, 109, 0.2);
+}
+
+/* Submit button styling */
+input[type="submit"] {
+    background-color: #32746D;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: all 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #104F55;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(16, 79, 85, 0.4);
+}
+
+/* Date and time container */
+.date-time-container {
+    display: flex;
+    gap: 15px;
+}
+
+.date-time-container .input-container {
+    flex: 1;
+}

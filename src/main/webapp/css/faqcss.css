@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+    --midnight-green: #104F55;
+    --myrtle-blue: #32746D;
+    --cambridge-blue: #9EC5AB;
+    --dark-green: #01200F;
+    --night: #011502;
+}
+
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: 'Poppins', sans-serif;
+    background-image: linear-gradient(122deg, var(--myrtle-blue) 10%, var(--dark-green) 100%);
+    position: relative;
+}
+
+/* Blurred decorative background */
+body::before, body::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0.4;
+    z-index: -1;
+}
+
+body::before {
+    clip-path: circle(30% at left 20%);
+    background-image: linear-gradient(135deg, var(--midnight-green) 10%, var(--myrtle-blue) 100%);
+}
+
+body::after {
+    clip-path: circle(25% at right 80%);
+    background-image: linear-gradient(135deg, var(--midnight-green) 10%, var(--myrtle-blue) 100%);
+}
+
+/* FAQ Container */
+.faq-container {
+    max-width: 700px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 16px;
+    color: white;
+    z-index: 1;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    margin-left: 300px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+/* FAQ Item */
+.faq-item {
+    margin-bottom: 20px;
+}
+
+.question {
+    background: none;
+    border: none;
+    width: 100%;
+    font-size: 18px;
+    text-align: left;
+    padding: 15px 20px;
+    color: var(--cambridge-blue);
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    position: relative;
+}
+
+.question.active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.answer {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 20px;
+    color: #e4f2e7;
+    font-size: 15px;
+    transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+}
+
+.answer.show {
+    max-height: 200px;
+    padding: 10px 20px 20px;
+}

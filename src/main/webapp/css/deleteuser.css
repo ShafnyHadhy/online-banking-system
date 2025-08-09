@@ -1,0 +1,98 @@
+@charset "UTF-8";
+
+ body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #9EC5AB;
+    color: #32746D;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: linear-gradient( 122deg, #32746e  10%, #01200F 100%);
+    position: relative;
+    flex-direction: column;
+}
+
+ ::selection{
+      color: #32746e;
+      background: #104F55;
+    }
+    body::before,
+    body::after{
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      height: 100%;
+      width: 100%;
+      z-index: -1;
+    }
+  body::before{
+    clip-path: circle(30% at left 20%);
+    opacity: 0.4;
+    background-image: linear-gradient( 135deg, #104F55 10%, #32746e 100%);
+  }
+  body::after{
+    opacity: 0.4;
+    clip-path: circle(25% at right 80%);
+    background-image: linear-gradient( 135deg, #104F55 10%, #32746e 100%);
+    
+  }
+  
+  .page-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  margin-top: 50px;
+}
+
+h2 {
+    text-align: center;
+    color: #104F55;
+}
+
+form {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(26, 58, 111, 0.2);
+    width: 400px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: #F5F7FA;
+    color: #1A3A6F;
+}
+
+input[type="submit"] {
+    background: linear-gradient(135deg, #01200F, #32746D);
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: all 0.4s ease;
+}
+
+input[type="submit"]:hover {
+     background: linear-gradient(-135deg, #01200F, #32746D);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+br {
+    display: none;
+    }

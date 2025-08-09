@@ -1,0 +1,151 @@
+@charset "UTF-8";
+:root {
+    --midnight-green: #104F55;
+    --myrtle-blue: #32746D;
+    --cambridge-blue: #9EC5AB;
+    --dark-green: #01200F;
+    --night: #011502;
+    --light-grey: #f5f5f5;
+    --white: #ffffff;
+    --primary-btn-color: #32746D;
+    --secondary-btn-color: #104F55;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--light-grey);
+    margin: 0;
+    padding: 0;
+    color: var(--dark-green);
+    background-image: linear-gradient(122deg, #32746e 10%, #01200F 100%);
+}
+
+h1 {
+    color: var(--white);
+    text-align: center;
+    margin-top: 1em;
+}
+
+.table-container {
+    margin: 2em auto;
+    max-width: 500px;
+    background-color: var(--cambridge-blue);
+    padding: 1.5em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.table-container-bill {
+    margin: 2em auto;
+    max-width: 800px;
+    background-color: var(--cambridge-blue);
+    padding: 1.5em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.table-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-container th, .table-container td {
+    padding: 1em;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.table-container th {
+    background-color: var(--myrtle-blue);
+    color: var(--white);
+}
+
+.table-container tr:nth-child(even) {
+    background-color: var(--light-grey);
+}
+.table-container tr:nth-child(odd) {
+    background-color: var(--white);
+}
+
+.table-container a {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background-color: var(--myrtle-blue);
+    color: var(--white);
+}
+
+.edit-btn:hover {
+    background-color: var(--midnight-green);
+}
+
+.delete-btn {
+    background-color: #ff6347;
+    color: var(--white);
+}
+
+.delete-btn:hover {
+    background-color: #d9534f;
+}
+
+.pay-btn {
+    background-color: var(--myrtle-blue);
+    color: var(--white);
+}
+
+.pay-btn:hover {
+    background-color: var(--midnight-green);
+}
+
+.submit-btn {
+    background-color: var(--myrtle-blue);
+    color: var(--white);
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background-color: var(--midnight-green);
+}
+
+.action-buttons {
+    text-align: center;
+    margin-top: 1.5em;
+}
+
+form input {
+    background-color: var(--cambridge-blue);
+}
+
+form input, form button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+}
+
+form input[type="date"], form input[type="number"], form input[type="text"] {
+    background-color: var(--white);
+}
+
+form button {
+    background-color: var(--myrtle-blue);
+    color: var(--white);
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: var(--midnight-green);
+}
